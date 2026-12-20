@@ -1,15 +1,14 @@
 # Capacitor & Inductor Equivalent Network & Energy Calculator
 
 **Author:** Prince Dary Mejillano
-**Course:** Programming Logic and Design (CpE & ECE) – Final Project (Topic #25)
+**Course:** Programming Logic and Design - BSECE - 1
 
 A Java console program that computes the equivalent capacitance and inductance of a network (series and parallel) and the energy stored in each. It also prints a voltage sweep table. It is written with Object-Oriented Programming (classes, objects, constructors, encapsulation).
 
 ## Files
 | File | Purpose |
-|---|---|
-| `ReactiveNetwork.java` | Solver/model class. Private fields, default and parameterized constructors, validated setters, getters, calculation methods. No `Scanner`. |
-| `Mejillano_Final.java` | Driver class. Handles user input and formatted output only. |
+ReactiveNetwork.java is my Solver/model class. Private fields, default and parameterized constructors, validated setters, getters, calculation methods. 
+Mejillano_Final.java is the main class. Handles user input and formatted output only. 
 
 ## Features
 - Series and parallel equivalent capacitance (Ceq) and inductance (Leq)
@@ -78,7 +77,5 @@ I checked the program output against hand calculations using the sample input ab
 I also tested invalid input (negative values, zero counts, letters instead of numbers) to confirm the program does not crash.
 
 ## AI-usage disclosure
-- **AI tool used:** Claude (Anthropic).
-- **AI-assisted parts:** debugging and improving my code. This included copying the arrays in the setters and getters, adding input checks to the driver, adding validation to `sweepVoltage`, and checking the formulas.
-- **My own work:** [EDIT THIS: write what you wrote or understood yourself, e.g. the original class design, formulas, and conversions.]
-- **Verification:** I checked every formula by hand (table above) and tested normal and invalid inputs by running the program.
+- **AI tool used:** Claude and ChatGPT
+- **AI-assisted parts:** debugging and improving my code. I also made it check if the code is correct
